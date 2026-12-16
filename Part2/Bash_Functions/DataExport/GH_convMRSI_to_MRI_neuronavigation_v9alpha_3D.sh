@@ -3,8 +3,8 @@
 ### set up for brainlab dicom export too
 # v9: checks for interpolate to magnitude flag
 
-# Debugging
-export out_dir='/ceph/mri.meduniwien.ac.at/departments/radiology/mrsbrain/lab/Process_Results/Tumor_Patients/Part2Debugging_Jan2021/Part1_Output_TP050_01/'
+# For debugging, set the output folder:
+# export out_dir=/path/to/ProcessResults/Pt###/
 export outfolder_interpolation=1
 export clinical_flag=0
 

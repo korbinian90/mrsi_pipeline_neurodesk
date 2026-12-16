@@ -3,7 +3,7 @@
 # export T1w_path=/path/to/MsmtData/Patients/Pt###/UNI (is UNI correct or should it be INV1, INV2, T1?)
 # export out_dir=/path/to/ProcessResults/Pt###
 # cd ${out_dir}/maps/
-# bash /ceph/mri.meduniwien.ac.at/departments/radiology/mrsbrain/lab/Sourcecode/MRSI_Processing_ReleaseVersions/Part2_Registration_Evaluation_v1.x14.22b/GH_convert_MRSI_to_Brainlab_v3.sh 
+# bash /path/to/GH_convert_MRSI_to_Brainlab_v3.sh 
 #
 #
 ##todo: -run in the cript -parse all niftis

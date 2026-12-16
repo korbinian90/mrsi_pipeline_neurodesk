@@ -9,9 +9,6 @@
 # export out_path=/path/to/out
 # Note that the tmp directory must contain csi_template.mnc
 
-#B1_path=/ceph/mri.meduniwien.ac.at/departments/radiology/mrsbrain/lab/Measurement_Data/3DMRSIMAP_Volunteers/3DMRSIMAP_Vol_12_A/B1/
-#tmp_dir=/ceph/mri.meduniwien.ac.at/departments/radiology/mrsbrain/home/plazen/WIP/StandaloneB1Corr/tmp
-#out_path=/ceph/mri.meduniwien.ac.at/departments/radiology/mrsbrain/home/plazen/WIP/StandaloneB1Corr/out
 
 
 echo -e "\n\n##### B1 preparations #####"
